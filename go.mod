@@ -14,7 +14,7 @@ require (
 	github.com/wneessen/go-mail v0.8.2
 	github.com/zitadel/zitadel-go/v3 v3.30.1
 	go-simpler.org/env v0.12.0
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	golang.org/x/text v0.45.0
 )
 
